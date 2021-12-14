@@ -37,9 +37,12 @@ Taxonomies
 * taxonomy_term--tags: https://levy-test.mse.jhu.edu/jsonapi/taxonomy_term/tags
 * taxonomy_vocabulary--taxonomy_vocabulary: https://levy-test.mse.jhu.edu/jsonapi/taxonomy_vocabulary/taxonomy_vocabulary
 
-Other
-* date_format--date_format:  https://levy-test.mse.jhu.edu/jsonapi/date_format/date_format
+Files 
+* file--pdf: https://levy-test.mse.jhu.edu/jsonapi/node/levy_collection_item/field_pdf
+* file-images: https://levy-test.mse.jhu.edu/jsonapi/paragraph/collection_item_image/field_item_image
 * file--file: https://levy-test.mse.jhu.edu/jsonapi/file/file
 * image_style--image_style: https://levy-test.mse.jhu.edu/jsonapi/image_style/image_style
+
+Other
 * path_alias--path_alias: https://levy-test.mse.jhu.edu/jsonapi/path_alias/path_alias
 * rdf_mapping--rdf_mapping: https://levy-test.mse.jhu.edu/jsonapi/rdf_mapping/rdf_mapping
