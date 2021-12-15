@@ -14,7 +14,8 @@
 6. Post new pdf files to Drupal site and record identifiers.
     - script: [`postPDFs.csv`](https://github.com/mjanowiecki/levy-api/blob/main/post/postPDFs.py)
     - results: `logofPDFS.csv`
-7. Construct **levy_collection_items** json using taxonomy, **collection_name**, *pdf*, and **collection_item_images** identifiers.
+7. Construct **levy_collection_items** json using taxonomy, **collection_name**, **pdf**, and **collection_item_images** identifiers.
+
 8. Post **levy_collection_item**.
     - script: [`postNode_levy_collection_item.py`](https://github.com/mjanowiecki/levy-api/blob/main/post/postNode_levy_collection_item.py)
       - Creates new **levy_collection_item**.
