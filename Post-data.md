@@ -1,7 +1,9 @@
 1. Post new taxonomy terms and record identifiers.
+    - data: `taxonomyTermsToCreate.csv`
     - script: [`postTaxonomyTerms.py`](https://github.com/mjanowiecki/levy-api/blob/main/post/postTaxonomyTerms.py)
     - results: `logOfTaxonomyTermsAdded.csv`
 2. Post new **levy_collection_names** and record identifiers.
+    - data: `levy_collection_namesToCreate.csv`
     - script: [`postNode_levy_collection_names.py`](https://github.com/mjanowiecki/levy-api/blob/main/post/postNode_levy_collection_names.py)
     - results: `logOfLevyCollectionNamesAdded.csv`
 3. Create spreadsheet for **collection_name** paragraphs for each `field_people` field, using **levy_collection_names** and **creator_r** identifiers.
