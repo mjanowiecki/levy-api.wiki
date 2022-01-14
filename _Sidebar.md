@@ -12,8 +12,8 @@
 
 <details>
 <summary>Posting new items</summary>
-<li><a href="https://github.com/mjanowiecki/levy-api/wiki/Prep-Data">Prep data</a</li>
-<li><a href="https://github.com/mjanowiecki/levy-api/wiki/Post-data">Post data</a></li>
+<li><a href="https://github.com/mjanowiecki/levy-api/wiki/Prepping-data">Prepping data</a</li>
+<li><a href="https://github.com/mjanowiecki/levy-api/wiki/Posting-new-items">Posting new items</a></li>
 </details>
 
 [JSON:API endpoints](https://github.com/mjanowiecki/levy-api/wiki/Endpoints)
