@@ -7,7 +7,7 @@ Workflow for preparing metadata for new items for ingest into Drupal.
 
 2. Get existing levy_collection_names from Drupal.
     - script: [`get/getNode_levy_collection_names.py`](https://github.com/mjanowiecki/levy-api/blob/main/get/getNode_levy_collection_names.py)
-    - output: `allCollectionNames.csv` (spreadsheet with all existing **levy_collection_names** in Drupal)
+    - output: `allCollectionNames.csv` (spreadsheet with all existing levy_collection_names in Drupal)
 
 ## Get list of terms from new data.
 1. Get list of taxonomy terms and levy_collection_names from spreadsheet of new data.
