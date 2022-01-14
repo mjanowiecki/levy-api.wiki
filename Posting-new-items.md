@@ -5,6 +5,14 @@
     - script: [`postTaxonomyTerms.py`](https://github.com/mjanowiecki/levy-api/blob/main/post/postTaxonomyTerms.py)
     - output: `logOfTaxonomyTermsAdded.csv`
 2. Add taxonomy identifiers to spreadsheet of new items.
+    - input: `logOfTaxonomyTermsAdded.csv`, `levy-api/items-matched/`, and `finalmetadata.csv`.
+    - script: `addTaxonomyIdentifiersToSpreadsheet.py`
+    - output: 
+       - `completed_field_instrumentation_metadata_id.csv`
+       - `completed_field_publisher_id.csv`
+       - `completed_field_publisher_id.csv`
+       - `01_finalmetadata.csv`
+       - `allTaxonomyIdentifiersByFileIdentifiers.csv`
 
 ## Step 2: Post levy_collection_name nodes and paragraphs
 
