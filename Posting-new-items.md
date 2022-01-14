@@ -22,7 +22,7 @@
     - output: `logOfLevyCollectionNamesAdded.csv`
 2. Create spreadsheet for collection_name paragraphs for each `field_people` field, using `levy_collection_names` and `creator_r` identifiers.
     - input: `matched_CollectionNames.csv` and `logOfLevyCollectionNamesAdded.csv`
-    - script: `createParagraphy_collection_name.py`
+    - script: `createParagraph_collection_name.py`
     - output: `paragraph_levy_collection_namesToAdd.csv`
 3. Post new levy_collection_name paragraphs and record identifiers.
     - input: `paragraph_levy_collection_namesToAdd.csv`
