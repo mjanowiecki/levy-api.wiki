@@ -6,7 +6,7 @@
     - output: `logOfTaxonomyTermsAdded.csv`
 2. Add taxonomy identifiers to spreadsheet of new items.
     - input: `logOfTaxonomyTermsAdded.csv`, `levy-api/items-matched/`, and `finalmetadata.csv`.
-    - script: `addTaxonomyIdentifiersToSpreadsheet.py`
+    - script: [`addTaxonomyIdentifiersToSpreadsheet.py`](https://github.com/mjanowiecki/levy-api/blob/main/addTaxonomyIdentifiersToSpreadsheet.py)
     - output: 
        - `completed_field_instrumentation_metadata_id.csv`
        - `completed_field_publisher_id.csv`
@@ -22,7 +22,7 @@
     - output: `logOfLevyCollectionNamesAdded.csv`
 2. Create spreadsheet for collection_name paragraphs for each `field_people` field, using `levy_collection_names` and `creator_r` identifiers.
     - input: `matched_CollectionNames.csv` and `logOfLevyCollectionNamesAdded.csv`
-    - script: `createParagraph_collection_name.py`
+    - script: [`createParagraph_collection_name.py`](https://github.com/mjanowiecki/levy-api/blob/main/createParagraph_collection_name.py)
     - output: `paragraph_levy_collection_namesToAdd.csv`
 3. Post new levy_collection_name paragraphs and record identifiers.
     - input: `paragraph_levy_collection_namesToAdd.csv`
@@ -30,7 +30,7 @@
     - output: `logofLevyParagraphCollectionName.csv`
 4. Add levy_collection_name identifiers to spreadsheet of new items.
     - input: `logofLevyParagraphCollectionName.csv` and `01_finalmetadata.csv`
-    - script:`addParagraphIdentifiersToSpreadsheet.py`
+    - script: [`addParagraphIdentifiersToSpreadsheet.py`](https://github.com/mjanowiecki/levy-api/blob/main/addParagraphsIdentifiersToSpreadsheet.py)
     - output: `02_finalmetadata.csv`
 
 ## Step 3: Post files
