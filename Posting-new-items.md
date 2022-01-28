@@ -39,6 +39,9 @@
     - script: [`postFilesAndParagraph_collection_item_images.py`](https://github.com/mjanowiecki/levy-api/blob/main/post/postFilesAndParagraph_collection_item_images.py)
     - output: `logOfImagesAndPDFs.csv`
 3. Add PDF file identifiers and collection_item_images paragraph identifiers to spreadsheet of new items.
+    - input: `logOfImagesAndPDFs.csv` and `02_finalmetadata.csv`
+    - script: [`addFileInfoToSpreadsheet.py`](https://github.com/mjanowiecki/levy-api/blob/main/addFileInfoToSpreadsheet.py)
+    - output: `03_finalmetadata.csv`
 
 ## Step 4: Post new levy_collection_items
 1. Post levy_collection_item.
