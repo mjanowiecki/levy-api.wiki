@@ -1,11 +1,14 @@
 ## Step 1: Post taxonomies
 
 1. Post new taxonomy terms and record identifiers.
-    - input: `taxonomyTermsToCreate.csv`
+    - input: `termsToCreate/taxonomyTermsToCreate.csv`
     - script: [`postTaxonomyTerms.py`](https://github.com/mjanowiecki/levy-api/blob/main/post/postTaxonomyTerms.py)
-    - output: `logOfTaxonomyTermsAdded.csv`
+    - output: `logs/logOfTaxonomyTermsAdded.csv`
 2. Add taxonomy identifiers to spreadsheet of new items.
-    - input: `logOfTaxonomyTermsAdded.csv`, `levy-api/items-matched/`, and `finalmetadata.csv`.
+    - input: 
+        - `logs/logOfTaxonomyTermsAdded.csv`
+        - `levy-api/items-matched/`
+        - `finalmetadata.csv`.
     - script: [`addTaxonomyIdentifiersToSpreadsheet.py`](https://github.com/mjanowiecki/levy-api/blob/main/addTaxonomyIdentifiersToSpreadsheet.py)
     - output: 
        - `completed_field_instrumentation_metadata_id.csv`
@@ -17,20 +20,25 @@
 ## Step 2: Post levy_collection_name nodes and paragraphs
 
 1. Posts new levy_collection_names nodes and collection_name paragraphs. Record identifiers.
-    - input: `levy_collection_namesToCreate.csv`, `matched_CollectionNames.csv`
+    - input: 
+        - `termsToCreate/levy_collection_namesToCreate.csv`
+        - `matched_CollectionNames.csv`
     - script: [`postNodeAndParagraph_collection_names.py`](https://github.com/mjanowiecki/levy-api/blob/main/post/postNodeAndParagraph_collection_names.py)
     - output: 
-        - `logOfLevyCollectionNamesAdded.csv`
+        - `logs/logOfLevyCollectionNamesAdded.csv`
         - `paragraph_levy_collection_namesToAdd.csv`
-        - `logofLevyParagraphCollectionName.csv`
+        - `logs/logofLevyParagraphCollectionName.csv`
 4. Add levy_collection_name identifiers to spreadsheet of new items.
-    - input: `logofLevyParagraphCollectionName.csv` and `01_finalmetadata.csv`
+    - input: 
+        - `logs/logofLevyParagraphCollectionName.csv`
+        - `01_finalmetadata.csv`
     - script: [`addParagraphIdentifiersToSpreadsheet.py`](https://github.com/mjanowiecki/levy-api/blob/main/addParagraphsIdentifiersToSpreadsheet.py)
     - output: `02_finalmetadata.csv`
 
 ## Step 3: Post files
 1. Post new image and PDF files to Drupal site and create associated collection_item_images paragraphs and record identifiers.
-    - input: spreadsheet with image file locations and fileIdentifiers
+    - input: 
+        - `allFiles.csv` (spreadsheet with image file locations and fileIdentifiers)
     - script: [`postFilesAndParagraph_collection_item_images.py`](https://github.com/mjanowiecki/levy-api/blob/main/post/postFilesAndParagraph_collection_item_images.py)
     - output: `logOfImagesAndPDFs.csv`
 3. Add PDF file identifiers and collection_item_images paragraph identifiers to spreadsheet of new items.
