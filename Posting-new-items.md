@@ -34,14 +34,10 @@
     - output: `02_finalmetadata.csv`
 
 ## Step 3: Post files
-1. Post new image files to Drupal site and create associated collection_item_images paragraphs and record identifiers.
+1. Post new image and PDF files to Drupal site and create associated collection_item_images paragraphs and record identifiers.
     - input: spreadsheet with image file locations and fileIdentifiers
     - script: [`postFilesAndParagraph_collection_item_images.py`](https://github.com/mjanowiecki/levy-api/blob/main/post/postFilesAndParagraph_collection_item_images.py)
-    - output: `logofParagraphCollectionItemImages.csv`
-2. Post new pdf files to Drupal site and record identifiers.
-    - input: spreadsheet with pdf file locations and fileIdentifiers
-    - script: [`postPDFs.csv`](https://github.com/mjanowiecki/levy-api/blob/main/post/postPDFs.py)
-    - output: `logOfPDFS.csv`
+    - output: `logOfImagesAndPDFs.csv`
 3. Add PDF file identifiers and collection_item_images paragraph identifiers to spreadsheet of new items.
 
 ## Step 4: Post new levy_collection_items
