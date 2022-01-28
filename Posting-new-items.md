@@ -16,18 +16,13 @@
 
 ## Step 2: Post levy_collection_name nodes and paragraphs
 
-1. Post new levy_collection_names nodes and record identifiers.
-    - input: `levy_collection_namesToCreate.csv`
-    - script: [`postNode_levy_collection_names.py`](https://github.com/mjanowiecki/levy-api/blob/main/post/postNode_levy_collection_names.py)
-    - output: `logOfLevyCollectionNamesAdded.csv`
-2. Create spreadsheet for collection_name paragraphs for each `field_people` field, using `levy_collection_names` and `creator_r` identifiers.
-    - input: `matched_CollectionNames.csv` and `logOfLevyCollectionNamesAdded.csv`
-    - script: [`createParagraph_collection_name.py`](https://github.com/mjanowiecki/levy-api/blob/main/createParagraph_collection_name.py)
-    - output: `paragraph_levy_collection_namesToAdd.csv`
-3. Post new levy_collection_name paragraphs and record identifiers.
-    - input: `paragraph_levy_collection_namesToAdd.csv`
-    - script: [`postParagraph_collection_name.py`](https://github.com/mjanowiecki/levy-api/blob/main/post/postParagraph_collection_name.py)
-    - output: `logofLevyParagraphCollectionName.csv`
+1. Posts new levy_collection_names nodes and collection_name paragraphs. Record identifiers.
+    - input: `levy_collection_namesToCreate.csv`, `matched_CollectionNames.csv`
+    - script: [`postNodeAndParagraph_collection_names.py`](https://github.com/mjanowiecki/levy-api/blob/main/post/postNodeAndParagraph_collection_names.py)
+    - output: 
+        - `logOfLevyCollectionNamesAdded.csv`
+        - `paragraph_levy_collection_namesToAdd.csv`
+        - `logofLevyParagraphCollectionName.csv`
 4. Add levy_collection_name identifiers to spreadsheet of new items.
     - input: `logofLevyParagraphCollectionName.csv` and `01_finalmetadata.csv`
     - script: [`addParagraphIdentifiersToSpreadsheet.py`](https://github.com/mjanowiecki/levy-api/blob/main/addParagraphsIdentifiersToSpreadsheet.py)
