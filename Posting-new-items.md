@@ -8,7 +8,7 @@
     - input: 
         - `logs/logOfTaxonomyTermsAdded.csv`
         - `levy-api/items-matched/`
-        - `finalmetadata.csv`.
+        - `finalmetadata.csv`
     - script: [`addTaxonomyIdentifiersToSpreadsheet.py`](https://github.com/mjanowiecki/levy-api/blob/main/addTaxonomyIdentifiersToSpreadsheet.py)
     - output: 
        - `completed_field_instrumentation_metadata_id.csv`
@@ -38,7 +38,13 @@
 ## Step 3: Post files
 1. Post new image and PDF files to Drupal site and create associated collection_item_images paragraphs and record identifiers.
     - input: 
-        - `allFiles.csv` (spreadsheet with image file locations and fileIdentifiers)
+        - `allFiles.csv`. The spreadsheet should have the following columns:
+            - fileIdentifier
+            - copyright
+            - image_directory
+            - image
+            - pdf_directory
+            - pdf
     - script: [`postFilesAndParagraph_collection_item_images.py`](https://github.com/mjanowiecki/levy-api/blob/main/post/postFilesAndParagraph_collection_item_images.py)
     - output: `logs/logOfImagesAndPDFs.csv`
 3. Add PDF file identifiers and collection_item_images paragraph identifiers to spreadsheet of new items.
