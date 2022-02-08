@@ -40,6 +40,10 @@ input: Spreadsheet of new data<br/>
 script: [`explodeTaxonomiesAndNames.py`](https://github.com/mjanowiecki/levy-api/blob/main/explodeTaxonomiesAndNames.py)<br/>
 output: `levy-api/aggregated-taxonomies` & `levy-api/aggregated-roles`
 
+Now, we need to determine what taxonomy terms and levy_collection_names are contained in the metadata for our new items. This script "explodes" taxonomy terms and levy_collection_names from our metadata spreadsheet into CSVs aggregated by the terms themselves (for instance, "love" or "Smith, Bob"). In step four, we will compare these terms/names to those found in Step 1 and Step 2 and determine what terms/names are new and should be created in Drupal.
+
+To do this, run [`explodeTaxonomiesAndNames.py`](https://github.com/mjanowiecki/levy-api/blob/main/explodeTaxonomiesAndNames.py) with your metadata spreadsheet in the main `levy-api` directory.
+
 ## Determine what terms need to be created in Drupal. 
 
 ### 4. Compare taxonomy terms from new items to existing terms in Drupal.
