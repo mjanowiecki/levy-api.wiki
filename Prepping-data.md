@@ -38,3 +38,5 @@ Workflow for preparing metadata for new items for ingest into Drupal.
         - `matched_CollectionNames.csv` (items aggregated by levy_collection_names with Drupal identifiers added, if found)
         - `levy_collection_namesDone.csv` (list of levy_collection_names that already exist in Drupal)
         - `levy_collection_namesToCreate.csv` (list of levy_collection_names that DO NOT exist in Drupal and need to be created)
+
+Next: [Posting new items](https://github.com/mjanowiecki/levy-api/wiki/Posting-new-items)
