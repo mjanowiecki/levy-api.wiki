@@ -44,19 +44,41 @@ Now, we need to determine what taxonomy terms and levy_collection_names are cont
 
 To do this, run [`explodeTaxonomiesAndNames.py`](https://github.com/mjanowiecki/levy-api/blob/main/explodeTaxonomiesAndNames.py) with your metadata spreadsheet in the main `levy-api` directory.
 
+To learn about how to format your metadata spreadsheet and how to name your columns, please see [this example](https://github.com/mjanowiecki/levy-api/wiki/Example-of-metadata-spreadsheet). Helpful hints:
+
+- Names that will go into the field "people" are separated and listed in columns by relator term (for instance: lyricist, composer, arranger).
+- Multiple entries in the same field should be separated by a pipe "|". 
+- Columns are named after the field's "machine name." More information about each field and its machine name can be found [here](https://github.com/mjanowiecki/levy-api/wiki/Levy-Collection-Item).
+
 ## Determine what terms need to be created in Drupal. 
 
 ### 4. Compare taxonomy terms from new items to existing terms in Drupal.
 
 input: spreadsheets in `levy-api/existing-taxonomies` & `levy-api/aggregated-taxonomies`<br/>
 script: [`findExistingTaxTermsAndTermsToCreate.py`](https://github.com/mjanowiecki/levy-api/blob/main/findExistingTaxTermsAndTermsToCreate.py)<br/>
-output: `levy-api/items-matched`, `taxonomyTermsDone.csv`, `taxonomyTermsToCreate.csv`
+output: `levy-api/items-matched`, `termsDone/taxonomyTermsDone.csv`, `termsToCreate/taxonomyTermsToCreate.csv`
+
+This script compares taxonomy terms found in Drupal (Step 1) and terms found in your metadata spreadsheet (Step 3) and produces several helpful spreadsheets.
+
+The first is `taxonomyTermsDone.csv`, which is a CSV containing a list of taxonomy terms found in your metadata that already exist in Drupal. This is for your reference.
+
+The second is `taxonomyTermsToCreate.csv`, which is a CSV containing a list of taxonomy terms found in your metadata that DO NOT exist in Drupal and need to be created in later steps.
+
+Finally, a new folder named `items-matched` is created in your `levy-api` directory. This folder contains a CSV for each taxonomy with terms in your metadata spreadsheet. The CSV contains all of the taxonomy terms, associated fileIdentifiers, and the taxonomy terms' Drupal identifier (if found). We will rely on these spreadsheets in later steps.
 
 ### 5. Compare levy_collection_names from new items to existing terms in Drupal.
 
 input: `allCollectionNames.csv` & `levy-api/aggregated-roles`<br/>
 script: [`findExistingCollNamesAndNamesToCreate.py`](https://github.com/mjanowiecki/levy-api/blob/main/findExistingCollNamesAndNamesToCreate.py)<br/>
-output:`matched_CollectionNames.csv`, `levy_collection_namesDone.csv`, `levy_collection_namesToCreate.csv`
+output:`matched_CollectionNames.csv`, `termsDone/levy_collection_namesDone.csv`, `termsToCreate/levy_collection_namesToCreate.csv`
+
+This script compares levy_collection_names found in Drupal (Step 2) and terms found in your metadata spreadsheet (Step 3) and produces several helpful spreadsheets.
+
+The first is `levy_collection_namesDone.csv`, which is a CSV containing a list of levy_collection_names found in your metadata that already exist in Drupal. This is for your reference.
+
+The second is `levy_collection_namesToCreate.csv`, which is a CSV containing a list of levy_collection_names found in your metadata that DO NOT exist in Drupal and need to be created in later steps.
+
+Finally, a CSV called `matched_CollectionNames.csv` is created. It contains all of the levy_collection_names, associated fileIdentifiers, and the levy_collection_names' Drupal identifier (if found). We will rely on this spreadsheet in later steps.
 
 ***
 
