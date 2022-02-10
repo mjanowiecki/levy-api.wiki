@@ -14,7 +14,7 @@ output: `logs/logOfTaxonomyTermsAdded.csv`
 input:
 - `logs/logOfTaxonomyTermsAdded.csv`
 - `levy-api/items-matched/`
-- `finalmetadata.csv`
+-  metadata spreadsheet (named `finalmetadata.csv` in this example)
 
 script: [`addTaxonomyIdentifiersToSpreadsheet.py`](https://github.com/mjanowiecki/levy-api/blob/main/addTaxonomyIdentifiersToSpreadsheet.py)<br/>
 output:
@@ -45,7 +45,7 @@ output: `02_finalmetadata.csv`
 
 ### 1. Post new image and PDF files to Drupal site and create associated collection_item_images paragraphs and record identifiers.
 
-input: `allFiles.csv`<br/>
+input: File spreadsheet (named `allFiles.csv` in this example)<br/>
 script: [`postFilesAndParagraph_collection_item_images.py`](https://github.com/mjanowiecki/levy-api/blob/main/post/postFilesAndParagraph_collection_item_images.py)<br/>
 output: `logs/logOfImagesAndPDFs.csv`
 
