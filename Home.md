@@ -7,7 +7,7 @@ Drupal entities
 - [Taxonomies](https://github.com/mjanowiecki/levy-api/wiki/Taxonomies)
 
 Posting new items
-- [Prepping data](https://github.com/mjanowiecki/levy-api/wiki/Prepping-data)
-- [Posting new data](https://github.com/mjanowiecki/levy-api/wiki/Posting-new-items)
+- [1) Prepping data](https://github.com/mjanowiecki/levy-api/wiki/Prepping-data)
+- [2) Posting new data](https://github.com/mjanowiecki/levy-api/wiki/Posting-new-items)
 
 [JSON:API endpoints](https://github.com/mjanowiecki/levy-api/wiki/Endpoints)
