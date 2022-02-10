@@ -36,7 +36,7 @@ don't make duplicates of already existing names. To do this, run [`getNode_levy_
 
 ### 3. Get list of taxonomy terms and levy_collection_names from spreadsheet of new data.
 
-input: Spreadsheet of new data<br/>
+input: Metadata spreadsheet<br/>
 script: [`explodeTaxonomiesAndNames.py`](https://github.com/mjanowiecki/levy-api/blob/main/explodeTaxonomiesAndNames.py)<br/>
 output: `levy-api/aggregated-taxonomies` & `levy-api/aggregated-roles`
 
