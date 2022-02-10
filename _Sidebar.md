@@ -1,7 +1,7 @@
 [Home](home)
 
 <details>
-<summary>Drupal entities</summary>
+<summary><a href="https://github.com/mjanowiecki/levy-api/wiki/Drupal-entities">Drupal entities</a></summary>
 
 <li><a href="https://github.com/mjanowiecki/levy-api/wiki/Levy-Collection-Item">Levy Collection Item</a></li>
 <li><a href="https://github.com/mjanowiecki/levy-api/wiki/Levy-Collection-Names">Levy Collection Names</a</li>
