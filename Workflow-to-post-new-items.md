@@ -3,5 +3,5 @@ This workflow is meant to seamlessly guide you from a completed spreadsheet of m
 This workflow relies on the JSON:API module. For setup and authentication information for the JSON:API, please see the [readme](https://github.com/mjanowiecki/levy-api#readme).
 
 
-1) [Prepping data](https://github.com/mjanowiecki/levy-api/wiki/Prepping-data)
-2) [Posting new items](https://github.com/mjanowiecki/levy-api/wiki/Posting-new-items)
+[1. Prepping data](https://github.com/mjanowiecki/levy-api/wiki/Prepping-data)
+[2. Posting new items](https://github.com/mjanowiecki/levy-api/wiki/Posting-new-items)
