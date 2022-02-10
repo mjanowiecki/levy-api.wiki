@@ -44,11 +44,7 @@ Now, we need to determine what taxonomy terms and levy_collection_names are cont
 
 To do this, run [`explodeTaxonomiesAndNames.py`](https://github.com/mjanowiecki/levy-api/blob/main/explodeTaxonomiesAndNames.py) with your metadata spreadsheet in the main `levy-api` directory.
 
-To learn about how to format your metadata spreadsheet and how to name your columns, please see [this example](https://github.com/mjanowiecki/levy-api/wiki/Example-of-metadata-spreadsheet). Helpful hints:
-
-- Names that will go into the field "people" are separated and listed in columns by relator term (for instance: lyricist, composer, arranger).
-- Multiple entries in the same field should be separated by a pipe "|". 
-- Columns are named after the field's "machine name." More information about each field and its machine name can be found [here](https://github.com/mjanowiecki/levy-api/wiki/Levy-Collection-Item).
+To learn about how to format your metadata spreadsheet and how to name your columns, please see [this example](https://github.com/mjanowiecki/levy-api/wiki/Example-of-metadata-spreadsheet).
 
 ## Determine what terms need to be created in Drupal. 
 
