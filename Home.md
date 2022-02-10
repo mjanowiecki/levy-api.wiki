@@ -1,6 +1,6 @@
 Welcome to the levy-api wiki!
 
-Drupal entities
+[Drupal entities](https://github.com/mjanowiecki/levy-api/wiki/Drupal-entities)
 - [Levy Collection Item](https://github.com/mjanowiecki/levy-api/wiki/Levy-Collection-Item)
 - [Levy Collection Names](https://github.com/mjanowiecki/levy-api/wiki/Levy-Collection-Names)
 - [Paragraphs](https://github.com/mjanowiecki/levy-api/wiki/Paragraphs)
