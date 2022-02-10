@@ -11,7 +11,7 @@
 </details>
 
 <details>
-<summary>Posting new items</summary>
+<summary><a href="https://github.com/mjanowiecki/levy-api/wiki/Workflow-to-post-new-items">Workflow to post new items</a></summary>
 <li><a href="https://github.com/mjanowiecki/levy-api/wiki/Prepping-data">1) Prepping data</a</li>
 <li><a href="https://github.com/mjanowiecki/levy-api/wiki/Posting-new-items">2) Posting new items</a></li>
 </details>
