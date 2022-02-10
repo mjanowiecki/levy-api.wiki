@@ -9,5 +9,7 @@ Welcome to the levy-api wiki!
 [Workflow to post new items](https://github.com/mjanowiecki/levy-api/wiki/Workflow-to-post-new-items)
 - [1) Prepping data](https://github.com/mjanowiecki/levy-api/wiki/Prepping-data)
 - [2) Posting new data](https://github.com/mjanowiecki/levy-api/wiki/Posting-new-items)
+- [Example of file spreadsheet](https://github.com/mjanowiecki/levy-api/wiki/Example-of-file-spreadsheet)
+- [Example of metadata spreadsheet](https://github.com/mjanowiecki/levy-api/wiki/Example-of-metadata-spreadsheet)
 
 [JSON:API endpoints](https://github.com/mjanowiecki/levy-api/wiki/Endpoints)
