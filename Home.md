@@ -6,7 +6,7 @@ Welcome to the levy-api wiki!
 - [Paragraphs](https://github.com/mjanowiecki/levy-api/wiki/Paragraphs)
 - [Taxonomies](https://github.com/mjanowiecki/levy-api/wiki/Taxonomies)
 
-Posting new items
+[Workflow to post new items](https://github.com/mjanowiecki/levy-api/wiki/Workflow-to-post-new-items)
 - [1) Prepping data](https://github.com/mjanowiecki/levy-api/wiki/Prepping-data)
 - [2) Posting new data](https://github.com/mjanowiecki/levy-api/wiki/Posting-new-items)
 
