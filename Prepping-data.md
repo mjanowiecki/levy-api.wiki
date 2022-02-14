@@ -16,7 +16,7 @@ each type of taxonomy in Drupal.
 Currently, there are six taxonomies in the Lester Levy Sheet Music Collection:
 
 - Composition Metadata (composition_metadata.csv)
-- Content List (c)
+- Content List (c.csv)
 - Creator Roles (creator_r.csv)
 - Duplicate Reason Codes (duplicat.csv)
 - Instrumentation Metadata (instrumentation_metadata.csv)
