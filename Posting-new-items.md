@@ -60,6 +60,8 @@ input: File spreadsheet (named `allFiles.csv` in this example)<br/>
 script: [`postFilesAndParagraph_collection_item_images.py`](https://github.com/mjanowiecki/levy-api/blob/main/post/postFilesAndParagraph_collection_item_images.py)<br/>
 output: `logs/logOfImagesAndPDFs.csv`
 
+> :warning: *Note: Files (ie pdfs) that are not referenced by an entity are deleted after 6 hours. Setting can be accessed at admin/config/media/file-system. In other words, don't wait too long between this step and posting new levy_collection_items.*
+
 ### 2. Add PDF file identifiers and collection_item_images paragraph identifiers to spreadsheet of new items.
 
 In Drupal, files and collection_item_images are linked to levy_collection_items by their Drupal identifiers (UUIDs). This means we need to add the relevant identifiers to our metadata spreadsheet. This script gathers the identifiers from our log and adds them to our metadata spreadsheet. In order to keep track of the changes to the metadata spreadsheet, the new version of the spreadsheet is renamed "03_" plus the name of the original spreadsheet.
