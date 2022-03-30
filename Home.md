@@ -13,3 +13,5 @@ Welcome to the levy-api wiki!
 - [Example of metadata spreadsheet](https://github.com/mjanowiecki/levy-api/wiki/Example-of-metadata-spreadsheet)
 
 [JSON:API endpoints](https://github.com/mjanowiecki/levy-api/wiki/Endpoints)
+
+[Troubleshooting](https://github.com/mjanowiecki/levy-api/wiki/Troubleshooting)
