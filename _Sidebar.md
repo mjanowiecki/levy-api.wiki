@@ -18,5 +18,8 @@
 <li><a href="https://github.com/mjanowiecki/levy-api/wiki/Example-of-metadata-spreadsheet">Example of metadata spreadsheet</a></li>
 </details>
 
-[JSON:API endpoints](https://github.com/mjanowiecki/levy-api/wiki/Endpoints)<br>
+[Additional scripts](https://github.com/mjanowiecki/levy-api/wiki/Additional-scripts)
+
+[JSON:API endpoints](https://github.com/mjanowiecki/levy-api/wiki/Endpoints)
+
 [Troubleshooting](https://github.com/mjanowiecki/levy-api/wiki/Troubleshooting)
