@@ -23,3 +23,5 @@
 [JSON:API endpoints](https://github.com/mjanowiecki/levy-api/wiki/Endpoints)
 
 [Troubleshooting](https://github.com/mjanowiecki/levy-api/wiki/Troubleshooting)
+
+[Current issues](https://github.com/mjanowiecki/levy-api/wiki/Current-issues)
