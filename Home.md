@@ -16,4 +16,6 @@ Welcome to the levy-api wiki!
 
 [JSON:API endpoints](https://github.com/mjanowiecki/levy-api/wiki/Endpoints)
 
+[Current issues](https://github.com/mjanowiecki/levy-api/wiki/Current-issues)
+
 [Troubleshooting](https://github.com/mjanowiecki/levy-api/wiki/Troubleshooting)
